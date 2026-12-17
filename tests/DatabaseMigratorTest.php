@@ -14,9 +14,7 @@ class DatabaseMigratorTest extends TestCase
 {
     use CleanUpDatabase, WritesFiles;
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function it_dumps_the_database()
     {
         $migrator = new DatabaseMigrator(
@@ -37,9 +35,7 @@ class DatabaseMigratorTest extends TestCase
         $this->assertTrue(file_exists(__DIR__ . '/.database/export.sql'));
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function it_dumps_the_structure_for_multiple_connections()
     {
         $migrator = new DatabaseMigrator(
@@ -72,9 +68,7 @@ class DatabaseMigratorTest extends TestCase
         $this->assertTrue(file_exists(__DIR__ . '/.database/local/export.sql'));
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function it_does_not_cache_the_migrations()
     {
         $migrator = new DatabaseMigrator(
@@ -96,9 +90,7 @@ class DatabaseMigratorTest extends TestCase
         $this->assertTrue(file_exists(__DIR__ . '/.database/export.sql'));
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function it_registers_a_service_provider_before_migrating()
     {
         $migrator = new DatabaseMigrator(
@@ -124,9 +116,7 @@ class DatabaseMigratorTest extends TestCase
         $this->assertTrue(Schema::hasColumn('test_departments', 'active'));
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function it_rebuilds_the_files_if_the_migrations_change()
     {
         // Build the migrator

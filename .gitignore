@@ -4,3 +4,7 @@
 composer.lock
 .phpunit.result.cache
 .refresh-database.yml
+
+/docs/specs/
+/.phpunit.cache/
+/build/

@@ -15,9 +15,7 @@ trait CleanUpDatabase
         'export.sql',
     ];
 
-    /**
-     * @after
-     */
+    #[\PHPUnit\Framework\Attributes\After]
     public function removeDatabase()
     {
         if (file_exists(__DIR__ . '/../.database')) {

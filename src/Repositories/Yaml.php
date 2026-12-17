@@ -146,6 +146,6 @@ class Yaml implements Config
      */
     public function shouldDumpDatabase(): bool
     {
-        return is_null(env('DUMP_DATABASE')) ?: (boolean)env('DUMP_DATABASE');
+        return is_null(env('DUMP_DATABASE')) ?: (bool)env('DUMP_DATABASE');
     }
 }

@@ -9,9 +9,7 @@ class ConfigTest extends TestCase
 {
     use GeneratesConfig;
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function it_dynamically_calls_a_method()
     {
         $config = app(Config::class);
@@ -19,9 +17,7 @@ class ConfigTest extends TestCase
         $this->assertTrue($config->shouldDumpDatabase());
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function it_dynamically_calls_a_static_method()
     {
         $this->assertTrue(Config::shouldDumpDatabase());

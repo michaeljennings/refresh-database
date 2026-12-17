@@ -1,4 +1,4 @@
-# Refresh Database [![Build Status](https://travis-ci.org/michaeljennings/refresh-database.svg?branch=master)](https://travis-ci.org/michaeljennings/refresh-database) [![Latest Stable Version](https://poser.pugx.org/michaeljennings/refresh-database/v/stable)](https://packagist.org/packages/michaeljennings/refresh-database) [![Coverage Status](https://coveralls.io/repos/github/michaeljennings/refresh-database/badge.svg?branch=master)](https://coveralls.io/github/michaeljennings/refresh-database?branch=master)
+# Refresh Database [![Build Status](https://github.com/michaeljennings/refresh-database/actions/workflows/tests.yml/badge.svg)](https://github.com/michaeljennings/refresh-database/actions/workflows/tests.yml) [![Latest Stable Version](https://poser.pugx.org/michaeljennings/refresh-database/v/stable)](https://packagist.org/packages/michaeljennings/refresh-database) [![Coverage Status](https://coveralls.io/repos/github/michaeljennings/refresh-database/badge.svg?branch=master)](https://coveralls.io/github/michaeljennings/refresh-database?branch=master)
 
 When running database tests in laravel one of the biggest overheads is running all of your migrations, the bigger your application gets the longer it takes.
 
@@ -20,6 +20,9 @@ At the minute this package only works with phpunit and sqlite.
 |5.x|1.x|
 |6.x|1.x|
 |7.x|2.x|
+|12.x, 13.x|3.x|
+
+Version 3 requires PHP 8.3 or later, SQLite with the PDO SQLite extension, and the `sqlite3` command. The test matrix covers Laravel 12 on PHP 8.3–8.5 and Laravel 13 on PHP 8.3–8.6, using compatible Testbench 10 and 11 releases. Composer permits newer versions of Illuminate and Testbench. Upgrade older applications to PHP 8.3 and Laravel 12 or later before installing version 3.
 
 
 ## Installation
@@ -27,7 +30,7 @@ At the minute this package only works with phpunit and sqlite.
 To install the package run:
 
 ```
-composer require michaeljennings/refresh-database --dev
+composer require --dev "michaeljennings/refresh-database:^3.0"
 ```
 
 Or add `michaeljennings/refresh-database` to the require-dev section of your `composer.json`.
@@ -35,7 +38,7 @@ Or add `michaeljennings/refresh-database` to the require-dev section of your `co
 ```json
 ...
 "require-dev": {
-  "michaeljennings/refresh-database": "^2.0"
+  "michaeljennings/refresh-database": "^3.0"
 },
 ...
 ```

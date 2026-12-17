@@ -11,9 +11,7 @@ class RefreshMultipleConnectionsTest extends TestCase
 {
     use GeneratesConfig, RefreshDatabase, CleanUpDatabase;
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function it_generates_the_database_for_each_connection()
     {
         // Assert the database files were created successfully for the local
