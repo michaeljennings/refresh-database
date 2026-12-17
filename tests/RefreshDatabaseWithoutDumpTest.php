@@ -11,9 +11,7 @@ class RefreshDatabaseWithoutDumpTest extends TestCase
 {
     use RefreshDatabase, CleanUpDatabase, WritesConfig;
 
-    /**
-     * @before
-     */
+    #[\PHPUnit\Framework\Attributes\Before]
     public function setEnvVariables()
     {
         // Disable the database dump
@@ -33,9 +31,7 @@ class RefreshDatabaseWithoutDumpTest extends TestCase
         ]);
     }
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function it_reverts_to_the_default_refresh_database_trait()
     {
         // Assert the database files were not created successfully
@@ -46,9 +42,7 @@ class RefreshDatabaseWithoutDumpTest extends TestCase
         $this->assertTrue(Schema::hasTable('test_data'));
     }
 
-    /**
-     * @after
-     */
+    #[\PHPUnit\Framework\Attributes\After]
     public function removeEnvVariables()
     {
         putenv('DUMP_DATABASE=true');

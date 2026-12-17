@@ -11,8 +11,8 @@ trait GeneratesConfig
     /**
      * Write the config file and then run the database migrator.
      *
-     * @before
      */
+    #[\PHPUnit\Framework\Attributes\Before]
     public function addConfig()
     {
         $this->writeConfig();

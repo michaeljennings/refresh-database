@@ -11,9 +11,7 @@ class RefreshDatabaseTest extends TestCase
 {
     use GeneratesConfig, RefreshDatabase, CleanUpDatabase;
 
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function it_generates_the_database()
     {
         // Assert the database files were created successfully

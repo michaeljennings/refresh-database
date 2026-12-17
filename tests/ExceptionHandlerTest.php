@@ -9,9 +9,7 @@ use Symfony\Component\Console\Output\ConsoleOutput;
 
 class ExceptionHandlerTest extends TestCase
 {
-    /**
-     * @test
-     */
+    #[\PHPUnit\Framework\Attributes\Test]
     public function it_sets_the_output_verbosity()
     {
         $output = Mockery::mock(ConsoleOutput::class, [

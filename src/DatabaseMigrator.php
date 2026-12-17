@@ -70,7 +70,7 @@ class DatabaseMigrator
         string $databaseName,
         bool $cacheMigrations,
         string $output,
-        string $connection = null
+        ?string $connection = null
     ) {
         $baseDir = $this->config->getBaseDirectory();
 

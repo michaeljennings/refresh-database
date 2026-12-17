@@ -37,7 +37,7 @@ trait RefreshDatabase
      * @param string      $path
      * @param string|null $connection
      */
-    protected function executeDump(string $path, string $connection = null)
+    protected function executeDump(string $path, ?string $connection = null)
     {
         $this->app->make('db')->connection($connection)->unprepared(file_get_contents($path));
     }

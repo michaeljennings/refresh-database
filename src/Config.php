@@ -14,7 +14,7 @@ class Config
      */
     protected $repository;
 
-    public function __construct(ConfigContract $repository = null)
+    public function __construct(?ConfigContract $repository = null)
     {
         $this->repository = is_null($repository) ? app(Yaml::class) : $repository;
     }

@@ -37,8 +37,8 @@ output: tests";
     /**
      * Remove the config file after if it exists.
      *
-     * @after
      */
+    #[\PHPUnit\Framework\Attributes\After]
     public function removeConfig()
     {
         $this->deleteFile($this->configLocation);
